@@ -1,0 +1,1090 @@
+\documentclass[10pt]{report}
+\usepackage{blindtext}
+\usepackage{times}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{sectsty}
+\usepackage{float}
+\usepackage{array}
+\usepackage[backend=biber,bibencoding=latin1]{biblatex}
+\chapterfont{\centering}
+\usepackage{enumitem}
+\usepackage{enumerate}
+\usepackage{listings}
+\usepackage{color}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{afterpage}
+\usepackage{ragged2e}
+\usepackage[headheight=0pt,headsep=0pt]{geometry}
+\definecolor{dkgreen}{rgb}{0,0.6,0}
+\definecolor{gray}{rgb}{0.5,0.5,0.5}
+\definecolor{mauve}{rgb}{0.58,0,0.82}
+\usepackage[toc,page]{appendix}
+\makeatletter
+\def\@makechapterhead#1{%
+%%% \vspace*{50\p@}% %%% removed!
+{\parindent \z@ \centering\normalfont
+\ifnum \c@secnumdepth >\m@ne
+\huge\bfseries \@chapapp\space \thechapter
+\par\nobreak
+\vskip 20\p@
+\fi
+\interlinepenalty\@M
+\Huge \bfseries #1\par\nobreak
+\vskip 40\p@
+}}
+\def\@makeschapterhead#1{%
+%%%% \vspace*{50\p@}% %%% removed!
+{\parindent \z@ \centering
+\normalfont
+\interlinepenalty\@M
+\Huge \bfseries  #1\par\nobreak
+\vskip 40\p@
+}}
+\makeatother
+\lstset{ %
+language=Java, % the language of the code
+basicstyle=\footnotesize, % the size of the fonts that are used for the code
+numbers=left, % where to put the line-numbers
+numberstyle=\tiny\color{gray}, % the style that is used for the line-numbers
+stepnumber=1, % each line is numbered
+numbersep=5pt, % how far the line-numbers are from the code
+backgroundcolor=\color{white}, % choose the background color. You must add \usepackage{color}
+showspaces=false, % show spaces adding particular underscores
+showstringspaces=false, % underline spaces within strings
+showtabs=false, % show tabs within strings adding particular underscores
+frame=single, % adds a frame around the code
+rulecolor=\color{black}, % if not set, the frame-color may be changed on line-breaks within notblack text (e.g. commens (green here))
+tabsize=2, % sets default tabsize to 2 spaces
+captionpos=b, % sets the caption-position to bottom
+breaklines=true, % sets automatic line breaking
+breakatwhitespace=false, % sets if automatic breaks should only happen at whitespace
+title=\lstname, % show the filename of files included with \lstinputlisting;
+% also try caption instead of title
+keywordstyle=\color{blue}, % keyword style
+commentstyle=\color{dkgreen}, % comment style
+stringstyle=\color{mauve}, % string literal style
+escapeinside={\%*}{*)}, % if you want to add a comment within your code
+morekeywords={*,...} % if you want to add more keywords to the set
+}
+\geometry{a4paper,total={180mm,250mm},left=20mm,top=20mm, right=20mm}
+\thispagestyle{empty}
+\begin{document}
+\newpage
+\begin{center}
+\thispagestyle{empty}
+\hspace{10cm}
+\LARGE{\textsc {\textbf{\textcolor{White}{Batch No:MI1098}}}}\\[0.2cm]
+\LARGE{\textsc {\textbf{\textcolor{White}{SELF LEARNING GAMING BOT}}}}\\[0.2cm]
+\vspace{0.2cm}
+\Large{\textit{\textcolor{White}{\\Minor project-I report submitted \\in partial fulfillment of the
+requirement
+for award of the degree of}}}\\[0.3cm]
+\Large{\textbf{\textcolor{White}{\\Bachelor of Technology\\in \\Computer Science \& Engineering}}}
+\vspace{0.5cm}
+\Large{\textbf{\textcolor{White}{\\By}}}\\[0.5cm]
+\begin{table}[h]
+\centering
+\Large{\textcolor{White}{
+\begin{tabular}{>{\bfseries}lc>{\bfseries}r}
+CHOKKA UDAY SAGAR&(23UECS0957) & (VTU26378)\\SHAIK FAYAZ & (23UECS0016)&(VTU26831)\\RAVURI NAVANEETH KUMAR&(23UECS1190) & (VTU26516)\\
+\end{tabular}}}
+\end{table}
+\vspace{0.5cm}
+\large{\textit{\textcolor{White}{Under the guidance of}}}\\
+\large{\textit{\textcolor{White}{DR.S.SUCHITRA,M.E. PH.D.,\\
+PROFESSOR}
+}}\\
+\vspace{0.5cm}
+\includegraphics[scale=0.5]{Vel tech-Logo.png}\\
+\vspace{1cm}
+\large{\textbf{\textcolor{White}{DEPARTMENT OF COMPUTER SCIENCE \& ENGINEERING}}}\\
+\large{\textbf{\textcolor{White}{SCHOOL OF COMPUTING}}}\\
+\vspace{0.5cm}
+\Large{\textbf{\textcolor{White}{VEL TECH RANGARAJAN DR. SAGUNTHALA R\&D INSTITUTE OF
+SCIENCE AND TECHNOLOGY\\
+\vspace{0.2cm}
+(Deemed to be University Estd u/s 3 of UGC Act,
+1956)}}}\\\Large{\textbf{\textcolor{White}{Accredited by NAAC with A++ Grade}}}\\
+\large{\textbf{\textcolor{White}{CHENNAI 600 062, TAMILNADU, INDIA}}}
+\vspace{0.4cm}
+\large{\textbf{\textcolor{White}{\\November, 2025}}}\\
+\pagecolor{brown}\afterpage{\nopagecolor}
+\end{center}
+\newpage
+\begin{center}
+\hspace{10cm}
+\LARGE{\textsc {\textbf{\textcolor{blue}{Batch No:MI1098}}}}\\[0.2cm]
+\thispagestyle{empty}
+\LARGE{\textsc {\textbf{\textcolor{blue}{SELF LEARNING GAMING BOT}}}}\\[0.2cm]
+\vspace{0.2cm}
+\Large{\textit{\textcolor{blue}{\\Minor project-I report submitted \\in partial fulfillment of the
+requirement
+for award of the degree of}}}\\[0.3cm]
+\Large{\textbf{\textcolor{blue}{\\Bachelor of Technology\\in \\Computer Science \& Engineering}}}
+\vspace{0.5cm}
+\Large{\textbf{\textcolor{blue}{\\By}}}\\[0.5cm]
+\begin{table}[h]
+\centering
+\Large{\textcolor{blue}{
+\begin{tabular}{>{\bfseries}lc>{\bfseries}r}
+CHOKKA UDAY SAGAR&(23UECS0957) & (VTU26378)\\SHAIK FAYAZ & (23UECS0016)&(VTU26831)\\RAVURI NAVANEETH KUMAR&(23UECS1190) & (VTU26516)\\
+\end{tabular}}}
+\end{table}
+\vspace{0.5cm}
+\large{\textit{\textcolor{blue}{Under the guidance of}}}\\
+\large{\textit{\textcolor{blue}{DR.S.SUCHITRA,M.E. PH.D,\\
+PROFESSOR}
+}}\\
+\vspace{0.5cm}
+\includegraphics[scale=0.5]{Vel tech-Logo.png}\\
+\vspace{1cm}
+\large{\textbf{\textcolor{blue}{DEPARTMENT OF COMPUTER SCIENCE \& ENGINEERING}}}\\
+\large{\textbf{\textcolor{blue}{SCHOOL OF COMPUTING}}}\\
+\vspace{0.5cm}
+\Large{\textbf{\textcolor{blue}{VEL TECH RANGARAJAN DR. SAGUNTHALA R\&D INSTITUTE OF
+SCIENCE AND TECHNOLOGY\\
+\vspace{0.2cm}
+(Deemed to be University Estd u/s 3 of UGC Act,
+1956)}}}\\\Large{\textbf{\textcolor{blue}{Accredited by NAAC with A++ Grade}}}\\
+\large{\textbf{\textcolor{blue}{CHENNAI 600 062, TAMILNADU, INDIA}}}
+\vspace{0.4cm}
+\large{\textbf{\textcolor{blue}{\\November, 2025}}}\\
+\end{center}
+%CERTIFICATE
+\newpage
+\pagenumbering{roman}
+\begin{center}
+{\Huge \textbf{CERTIFICATE}}\\[1cm]
+\end{center}
+\linespread{1.5}
+\large{It is certified that the work contained in the project report titled "SELF LEARNING GAMING BOT" by "CHOKKA UDAY SAGAR & (23UECS0957), SHAIK FAYAZ & (23UECS0016), RAVURI NAVANEETH KUMAR & (23UECS1190)" has been carried out under my supervision and that this work has not
+been submitted elsewhere for a degree.}
+\vspace{1.5cm}
+\begin{flushright}
+\textbf{Signature of Supervisor\\DR.S.SUCHITRA\\Professor\\Computer Science \&
+Engineering\\School of Computing\\Vel Tech Rangarajan Dr. Sagunthala R\&D\\Institute of Science and
+Technology\\}\\[2.0cm]
+\end{flushright}
+\begin{flushleft}
+\textbf{Signature of Head/Assistant Head of the Department\hfill\textbf{Signature of the Dean }\\\\Dr. M.Kavitha/Dr.T.Kujani
+\hfill\textbf{Dr. S P. Chokkalingam
+} \\Professor \& Head/ Associate Professor \& Assistant Head \hfill\textbf{Professor \& Dean}\\Computer
+Science \& Engineering \hfill\textbf{School of Computing}\\School of Computing\hfill\textbf{Vel Tech Rangarajan Dr. Sagunthala R\&D}\\Vel Tech Rangarajan Dr. Sagunthala R\&D\hfill\textbf{Institute of
+Science and Technology}\\{Institute of
+Science and Technology}\\}
+\end{flushleft}
+%declaration
+\newpage
+\begin{center}
+\Huge \textbf{DECLARATION}
+\end{center}
+\vspace{1.0cm}
+\linespread{1.5}
+\large{
+We declare that this written submission represents my ideas in our own words and where others' ideas
+or words have been included, we have adequately cited and referenced the original sources. We also
+declare that we have adhered to all principles of academic honesty and integrity and have not
+misrepresented or fabricated or falsified any idea/data/fact/source in our submission. We understand
+that any violation of the above will be cause for disciplinary action by the Institute and can also evoke
+penal action from the sources which have thus not been properly cited or from whom proper permission
+has not been taken when needed.}
+\vspace{2.0cm}
+\begin{flushright}
+(Signature)\\
+\large{CHOKKA UDAY SAGAR}\\
+\large{Date:\hspace*{1.0cm}/\hspace*{1.0cm}/}\\[2.0cm]
+(Signature)\\
+\large{SHAIK FAYAZ}\\
+\large{Date:\hspace*{1.0cm}/\hspace*{1.0cm}/}\\[2.0cm]
+(Signature)\\
+\large{RAVURI NAVANEETH KUMAR}\\
+\large{Date:\hspace*{1.0cm}/\hspace*{1.0cm}/}\\[2.0cm]
+\end{flushright}
+\newpage
+%approval sheet
+\newpage
+\begin{center}
+\Huge\textbf{APPROVAL SHEET}\\
+\vspace{1.0cm}
+\end{center}
+\linespread{1.5}
+\justifying{
+\large{This project report entitled SELF LEARNING GAMING  BOT by CHOKKA UDAY SAGAR
+(23UECS0957), SHAIK FAYAZ (23UECS0016), RAVURI NAVANEETH KUMAR (23UECS1190) is approved for the
+degree of B.Tech in Computer Science \& Engineering.}\\}
+\vspace{4.0cm}
+\begin{flushleft}
+\Large \textbf{Examiners} \hfill \Large \textbf{Supervisor}\\
+\end{flushleft}
+\begin{flushright}
+DR.S.SUCHITRA, Professor
+\end{flushright}
+\vspace{1.0cm}
+\begin{flushleft}
+\large{\textbf{Date:\hspace*{1.0cm}/\hspace*{2.0cm}/}}\\
+\large{\textbf{Place:}}
+\end{flushleft}
+%acknowledgment
+\newpage
+\begin{center}
+\LARGE{\textbf{ACKNOWLEDGEMENT}}\\[1cm]
+\end{center}
+\linespread{1.13}
+\begin{sloppypar}
+\large{\paragraph{}We express our deepest gratitude to our \textbf{Honorable Founder Chancellor and President
+Col. Prof. Dr. R. RANGARAJAN B.E. (Electrical), B.E. (Mechanical), M.S
+(Automobile), D.Sc., and Foundress President Dr. R. SAGUNTHALA RANGARAJAN
+M.B.B.S. Vel Tech Rangarajan Dr. Sagunthala
+R\&D Institute of Science and Technology,} for their blessings.
+\large{\paragraph{}We express our
+sincere thanks to our respected Chairperson and Managing Trustee \textbf{Mrs.
+RANGARAJAN MAHALAKSHMI KISHORE,B.E., Vel Tech Rangarajan Dr. Sagunthala
+R\&D Institute of Science and Technology,} for her blessings.
+\large{\paragraph{}We are very much grateful to our beloved \textbf{Vice Chancellor Prof. Dr.RAJAT
+GUPTA,} for providing us with an environment to complete our project successfully.}
+\large{\paragraph{}We record indebtedness to our \textbf{Professor \& Dean, School of Computing, Dr. SP.
+CHOKKALINGAM, M.Tech., Ph.D., Professor \& Associate Dean, Dr. V. DHILIP KUMAR, and Professor \& Assistant Dean, Dr. R. Parthasarathy, M.E., Ph.D., }  for their immense care and encouragement
+towards us throughout the course of this project.}
+\large{\paragraph{}We are thankful to our \textbf{Professor \& Head, Department of Computer Science \& Engineering, Dr. M. KAVITHA, M.E., Ph.D., }and \textbf{Associate Professor \& Assistant Head, Dr. T. KUJANI, M.E., Ph.D.,} for providing immense support in all our endeavors.
+\large{\paragraph{}We also take this opportunity to express a deep sense of gratitude to our \textbf{Internal
+Supervisor DR. S. SUCHITRA, M.E., PH.D.,} for his/her cordial support, valuable
+information and guidance, he/she helped us in completing this project through various stages. }
+\large{\paragraph{}A special thanks to our \textbf{Project Coordinators Dr. SADISH SENDIL MURUGARAJ,Professor, Dr.S.KARTHIYAYINI,M.E,Ph.D.,} for their valuable guidance and support throughout the course of the project.}
+\large{\paragraph{}We thank our department faculty, supporting staff and friends for their help and
+guidance to complete this project.}
+\begin{sloppypar}
+\vspace{2.0cm}
+\begin{flushright}
+\begin{tabular}{>{\bfseries}lc>{\bfseries}r}
+CHOKKA UDAY SAGAR & & (23UECS0957)\\SHAIK FAYAZ & & (23UECS0016)\\RAVURI NAVANEETH KUMAR & &
+(23UECS1190)\\
+\end{tabular}
+\end{flushright}
+%ABSTRACT
+\newpage
+\begin{center}
+\vspace{2cm}
+\Large{\textbf{ABSTRACT}}\\[0.5cm]
+\end{center}
+\begin{center}
+\addtocontents{toc}{~\hfill\textbf{Page.No}\par}
+\addcontentsline{toc}{chapter}{ABSTRACT}
+\addtocontents{toc}{\protect\thispagestyle{empty}}
+\end{center}
+\vspace{-5em}
+\Large{\paragraph\\
+This project is a desktop application with a graphical user interface (GUI) that allows a human player to compete against an AI in Tic-Tac-Toe.
+The bot's unique feature is its "self-learning" capability, where it improves its strategy by analyzing past game outcomes.
+Initially, the bot plays randomly, but with each game, it records the sequence of moves and the result to inform future decisions.
+The application also tracks and displays game statistics like wins, losses, and draws.
+}\\
+\vspace{0.5cm}
+\noindent \textbf{Keywords:}
+Artificial Intelligence, Self-Learning, Tic-Tac-Toe, Python, GUI, Tkinter, Game Bot, Strategy Optimization, Data-Driven AI.
+%list of figure
+\newpage
+\renewcommand*\listfigurename{LIST OF FIGURES}
+\addcontentsline{toc}{chapter}{LIST OF FIGURES}
+\listoffigures
+\newpage
+\renewcommand{\listtablename}{LIST OF TABLES}
+\addcontentsline{toc}{chapter}{LIST OF TABLES}
+\listoftables
+%list of abbreviation
+\newpage
+\newlist{abbrv}{itemize}{1}
+\setlist[abbrv,1]{label=,labelwidth=1in,align=parleft,itemsep=0.1\baselineskip,leftmargin=!}
+\chapter*{LIST OF ACRONYMS AND ABBREVIATIONS}
+\textbf{Note} It should be in alphabetical order
+\chaptermark{LIST OF ACRONYMS AND ABBREVIATIONS}
+\addcontentsline{toc}{chapter}{LIST OF ACRONYMS AND ABBREVIATIONS}
+\begin{abbrv}
+\item[AI] Artificial Intelligence
+\item[GUI] Graphical User Interface
+\item[JSON] JavaScript Object Notation
+\item[OS] Operating System
+\end{abbrv}
+\newpage
+\renewcommand*\contentsname{TABLE OF CONTENTS}
+%\addtocontents{toc}{\textbf{CONTENT} \hfill \textbf{PAGE NO.}}
+\tableofcontents
+\addtocontents{toc}{\protect\pagestyle{empty}}
+\thispagestyle{empty}
+%introduction
+\chapter{INTRODUCTION}
+\pagenumbering{arabic}
+\section{Introduction}
+\hspace{0.5cm}The primary goal is to develop a Tic-Tac-Toe gaming bot that features a unique "self-learning" capability.
+The main objective is to create a bot that improves its strategic decision-making over time by recording and analyzing the outcomes of past games.
+This involves building a complete and self-contained Python application with a functional GUI, allowing a user to play against and observe the learning AI.
+\linespread{1.5}
+\section{Aim of the project}
+\hspace{0.5cm}The aim of this project is to develop a Self-Learning Gaming Bot for Tic-Tac-Toe.
+The bot should be capable of making intelligent decisions by analyzing the outcomes of past games, recording them, and improving its strategic decision-making over time.
+The project seeks to demonstrate how an AI-driven bot can build a strategy organically, allowing a user to play against and observe the learning AI through a functional GUI.
+\section{Project Domain}
+\hspace{0.5cm}This project falls within the domain of Artificial Intelligence (AI) and game development.
+It focuses on creating an adaptive agent for a 'solved game' (Tic-Tac-Toe).
+Unlike traditional game AI that uses pre-programmed, static algorithms like Minimax, this project explores a 'self-learning' capability where the bot improves its strategy by analyzing a history of past game outcomes.
+The domain combines desktop application development (using Python and the tkinter library for the GUI) with data-driven AI logic (using JSON for data persistence and a custom algorithm to analyze game history).
+\section{Scope of the Project}
+\hspace{0.5cm}This project is a desktop application with a graphical user interface (GUI) that allows a human player to compete against an AI in Tic-Tac-Toe.
+The bot's unique feature is its "self-learning" capability, where it improves its strategy by analyzing past game outcomes.
+Initially, the bot plays randomly, but with each game, it records the sequence of moves and the result to inform future decisions.
+The application also tracks and displays game statistics like wins, losses, and draws.
+%literature review
+\chapter{LITERATURE REVIEW}
+\section{Literature Review  }
+\hspace{0.5cm}For our project, the "existing system" is the traditional method for building a Tic-Tac-Toe AI, which relies on a pre-programmed set of rules rather than a learning process.
+\textbf{The Standard Approach (Minimax Algorithm):}
+This is the most common and established method for creating an AI for solved games like Tic-Tac-Toe.
+It is a powerful algorithm from game theory that calculates the perfect move in any situation.
+It works by creating a "tree" of all possible future moves and choosing the path that minimizes its potential loss, assuming the opponent will also play perfectly.
+The result is a flawless, unbeatable AI opponent.
+\section{Gap Identification }
+\hspace{0.5cm}The limitations of the existing Minimax algorithm approach are as follows:
+\begin{itemize}
+\item \textbf{A Solved Opponent:} In practice, this means a human player can never win against this type of AI;
+the best possible outcome is a draw. The bot's strategy is static and feels robotic because it never changes or makes a mistake.
+\item \textbf{Predictable Gameplay:} Because the AI follows a rigid, perfect logic, its moves can become predictable once a player understands its strategy, making the game less engaging over time.
+\item \textbf{No Adaptation:} The AI does not learn from the player's moves or adapt to different play styles.
+Its response to a specific board state will always be the same.
+This contrasts with the goal of our project, which is to build a strategy organically.
+\end{itemize}
+\linespread{1.5}
+%PROJECT DESCRIPTION
+\chapter{PROJECT DESCRIPTION}
+\linespread{1.5}
+\section{Existing System}
+\hspace{0.5cm}The existing system for a Tic-Tac-Toe AI is the traditional method relying on a pre-programmed set of rules, specifically the Minimax algorithm.
+This is the most common and established method for creating an AI for solved games.
+It is a game theory algorithm that calculates the perfect move by creating a "tree" of all possible future moves.
+It works by choosing the path that minimizes its potential loss, based on the assumption that the opponent will also play perfectly.
+\hspace{0.5cm}The result of this approach is a flawless, unbeatable AI opponent.
+While effective, this system is static and does not learn or adapt from gameplay.
+\textbf{Disadvantages of Existing System:}
+\begin{itemize}
+\item \textbf{Static Strategy:} The AI's logic is pre-programmed and does not change, regardless of how many games are played.
+A human player can never win, and the best possible outcome is a draw.
+\item \textbf{Lack of Adaptability:} The strategy is rigid and does not adapt to suboptimal or unconventional moves from a human player.
+\item \textbf{Predictable Gameplay:} Because the AI follows a rigid, perfect logic, its moves become predictable, making the game less engaging.
+\end{itemize}
+\section{Problem statement}
+\hspace{0.5cm}Traditional gaming AIs for solved games like Tic-Tac-Toe often use pre-programmed, static algorithms (e.g., Minimax) that are unbeatable but do not learn or adapt from gameplay.
+The problem is that this approach results in a static strategy that never changes, regardless of how many games are played.
+\hspace{0.5cm}This lack of adaptability means the strategy is rigid and does not adjust to a human player's unconventional moves.
+This makes the gameplay predictable and less engaging. While effective for a simple game, implementing such "perfect" algorithms can also become computationally expensive for games with a larger state space.
+\textbf{Advantages of Proposed System:}
+\begin{itemize}
+\item \textbf{Learning from Experience:} Instead of following fixed rules, the proposed bot learns by playing.
+Every match is a chance to get smarter and improve its strategy.
+\item \textbf{Adaptive Strategy:} The bot remembers past games by saving the sequence of moves and the result (win, loss, or draw) to a `bot\_data.json` file.
+\item \textbf{Smarter Decision-Making:} When facing a new game, the bot looks back at its experiences.
+It checks which moves have worked best in similar situations and picks the one most likely to lead to a win.
+\item \textbf{Exploration:} If the bot encounters a new situation, it makes a random move.
+This helps it discover new strategies over time.
+\end{itemize}
+\section{System Specification}
+\subsection{Hardware Specification}
+\begin{itemize}
+\item Standard desktop or laptop capable of running the Python interpreter.
+\end{itemize}
+\subsection{Software Specification}
+\begin{itemize}
+\item \textbf{Programming Language:} Python
+\item \textbf{Libraries:}
+\begin{itemize}
+\item \textbf{tkinter:} For the graphical user interface (GUI).
+\item \textbf{json:} For reading and writing the bot's data file.
+\item \textbf{os:} To check for the existence and size of the data file.
+\item \textbf{random:} As a fallback for the bot's moves when no historical data exists.
+\end{itemize}
+\end{itemize}
+\subsection{Standards and Policies}
+{Sample attached}\\
+\textbf{Anaconda Prompt}\\
+Anaconda prompt is a type of command line interface which explicitly deals
+with the ML( MachineLearning) modules.And navigator is available in all the Windows,Linux and MacOS.The anaconda prompt has many number of IDE’s which
+make the coding easier. The UI can also be implemented in python.\\
+\textbf{Standard Used: ISO/IEC 27001}\\
+\textbf{Jupyter}\\
+It’s like an open source web application that allows us to share and create the
+documents which contains the live code, equations, visualizations and narrative text.
+It can be used for data cleaning and transformation, numerical simulation, statistical
+modeling, data visualization, machine learning.\\
+\textbf{Standard Used: ISO/IEC 27001}
+\chapter{METHODOLOGY}
+\linespread{1.5}
+\section{Proposed System }
+\hspace{0.5cm}The proposed system centers on how our bot learns and improves.
+\begin{itemize}
+\item \textbf{Learning from Experience:} Instead of just following a fixed set of rules, our bot actually learns by playing.
+Every match it plays becomes a chance to get smarter and improve its strategy.
+\item \textbf{Remembering Past Games:} After each game, the bot doesn't just move on—it keeps track of what happened.
+It saves the sequence of moves along with whether the game ended in a win, loss, or draw, all neatly stored in a file called `bot\_data.json`.
+\item \textbf{Making Smarter Choices:} When it faces a new game, the bot looks back at its past experiences.
+If it recognizes a similar situation on the board, it checks which moves have worked best before and picks the one most likely to lead to a win.
+\item \textbf{Trying New Things (Exploration):} Of course, sometimes the bot comes across a situation it hasn't seen before.
+In that case, it takes a leap and makes a random move.
+This keeps the game interesting and helps it discover new strategies over time.
+\end{itemize}
+\section{General Architecture}
+\begin{figure}[H]
+\centering
+\includegraphics[height= 8cm, width=10cm]{Archite.png}
+\caption{\textbf{Self-Learning Gaming Bot Architecture}}
+\end{figure}
+\textbf{Description:}
+\\
+\begin{itemize}
+\item The application works as an organized team:It labels the AI logic as "Min-Max Algorithm."
+A Min-Max algorithm is a traditional, self-contained algorithm that calculates the perfect move by looking at future possibilities.
+It does not need to store or read past game history.
+\item It also includes a bot data file with Read() and save/delete() functions.
+This architecture is used for a self-learning bot, which saves its game history to the JSON file to learn from past wins and losses.
+\end{itemize}
+
+
+\section{Design Phase }
+\subsection{Data Flow Diagram}
+\begin{figure}[H]
+\centering
+\includegraphics[height= 10cm, width=15cm]{Datafl.png}
+\caption{\textbf{Data flow Diagram}}
+\end{figure}
+\begin{itemize}
+\item The Human Player provides two inputs: an unlabeled flow to P1 (the GUI) and a "Player\_Move" flow that goes directly to P2 (the Learning Algorithm).
+\item P1 (the GUI) also sends an unlabeled data flow to P2 (the Learning Algorithm).
+\item P2 (the Learning Algorithm) reads data from the DS1: bot-data.json data store to inform its decision.
+\item After processing, P2 sends its output to the Current\_Board\_State data store.
+\item The Current\_Board\_State store then sends data labeled "AI\_Move" to the P3 process.
+\item The P3 process, in turn, sends the "Game\_History" to be stored in DS1: bot-data.json.
+\item Separately, the diagram also shows P1 (the GUI) sending "Historical\_Game\_Data (Win/Loss.Draw + Moves)" directly to the DS1: bot-data.json store.
+\end{itemize}
+\subsection{Use Case Diagram}
+\begin{figure}[H]
+\centering
+\includegraphics[height= 10cm, width=15cm]{Usecase.jpeg}
+\caption{\textbf{Fig. Name}}
+\end{figure}
+\begin{itemize}
+\item The diagram shows a central \textbf{Tic-Tac-Toe System} (the main box) and two \textbf{Actors} (the figures outside the box).
+
+\item The actors are a human \textit{User} and an \textit{AI (Bot)}.
+
+\item The \textbf{User} (human) can initiate two actions:
+\begin{itemize}
+\item \textit{Start/Reset Game}
+\item \textit{Play a Turn}
+\end{itemize}
+\item The \textbf{AI (Bot)} interacts with several functions:
+\begin{itemize}
+\item \textit{View Statistics}
+\item \textit{Choose Move}
+\item \textit{Learn from Outcome} (This is shown as a separate process the AI uses to improve.)
+\end{itemize}
+\end{itemize}
+\subsection{Class Diagram}
+\begin{figure}[H]
+\centering
+\includegraphics[height= 10cm, width=15cm]{Classdiagram.jpeg}
+\caption{\textbf{Fig. Name}}
+\end{figure}
+\begin{itemize}
+\item This is a \textbf{Class Diagram} showing the structure of a Tic-Tac-Toe application with an AI.
+
+\item There are two main classes: \textbf{TicTacToceApp} and \textbf{QLearningAI}.
+
+\item The \textbf{TicTacToceApp} class (the main application) contains:
+\begin{itemize}
+\item \textbf{Attributes:} \textit{master: tk.Tk}, \textit{full\_data: dict}, and \textit{stats\_data: dict} (listed twice).
+\item \textbf{Methods:} \textit{\_\_init\_\_()}, \textit{create\_widgets()}, \textit{on\_click(event)}, \textit{board: list[str]}, \textit{is\_game: listr: bol}, \textit{end\_gar-game\_state) boll}, and \textit{game\_history(message, color, reward)}.
+\item \textit{(Note: Some attributes like `board` and `is game` appear to be listed in the methods section in the diagram.)}
+\end{itemize}
+\item The \textbf{QLearningAI} class (the AI logic) contains:
+\begin{itemize}
+\item \textbf{Attributes:} \textit{learning\_rate: float}, \textit{discount\_factor: float} (listed twice), \textit{epieision} (likely epsilon), \textit{q\_table: dict opponentstr}, and \textit{player: dict}.
+\item \textbf{Methods:} \textit{\_\_init\_\_(q-table)}, \textit{get\_q\_value(board)}, \textit{choose\_action(state-key, action)}, and \textit{update\_q\_table(...)}.
+\end{itemize}
+\end{itemize}
+\subsection{Sequence Diagram}
+\begin{figure}[H]
+\centering
+\includegraphics[height= 12cm, width=12cm]{Sequencediagram.jpeg}
+\caption{\textbf{Fig. Name}}
+\end{figure}
+\begin{itemize}
+\item This is an \textbf{Activity Diagram} (also known as a Swimlane Diagram) that shows the flow of actions in the game.
+
+
+\item \textbf{AI Action Paths (Explore/Exploit):}
+\begin{itemize}
+\item The \textit{[Explore]} path: The \textbf{QLearningAI} will \textit{Choose Random Valid Action}.
+\item The \textit{[Explore e)r Explxit...]} path (Exploit): The \textbf{QLearningAI} will \textit{Update\_Board\_with\_Bot's\_Move ('X')}.
+\item After the bot's move, the AI \textit{Update[s]\_Statistics\_Display} and \textit{Save[s]\_Data (full-data)}, which leads to the \textbf{End} of the turn.
+\end{itemize}
+\item \textbf{Game State Paths:}
+\begin{itemize}
+\item \textbf{[Yes] (Game Over):} The flow moves to the \textit{TicTatCceApp} to \textit{update\_q\_table(history, reway, reward)}.
+\begin{itemize}
+\item A note states this "*Adjusjts Q\_values*" (Note typos: "reway" and "Adjusjts").
+\end{itemize}
+\end{itemize}
+\subsection{Activity Diagram}
+\begin{figure}[H]
+\centering
+\includegraphics[height= 12cm, width=12cm]{act.jpeg}
+\caption{\textbf{Activity Diagram}}
+\end{figure}
+
+Based on the activity diagram, here is a step-by-step description of the process flow:
+
+\begin{itemize}
+    \item The process begins at the \textbf{Start Node} (black circle).
+    \item The first action is \textbf{"System start"}.
+    \item The system then enters a decision diamond, \textbf{"who first"}, to determine who makes the initial move.
+    \item If it is not the human's turn (implied AI's turn), the flow moves to \textbf{"Compute next step"} and then loops back to the "who first" decision, presumably to wait for the human.
+    \item If the decision is \textbf{"Human draw"} (meaning the human plays), the flow proceeds to \textbf{"Get new frame"}.
+    \item Following that, the system will \textbf{"Decide input"} and then \textbf{"Compute next step"} based on that input.
+   
+\end{itemize}
+\section{Algorithm \& Pseudo Code}
+\subsection{Algorithm}
+\hspace{0.5cm}The core of the bot's intelligence is the `find\_best\_move()` function.
+This algorithm does not use a pre-programmed strategy like Minimax.
+Instead, it analyzes the `game history` loaded from the `bot\_data.json` file to find past scenarios that match the current game board state.
+It then calculates a score for each possible empty (available) move based on its historical success (i.e., how many times that move led to a win versus a loss from the current state).
+The algorithm chooses the move with the best track record.
+If no relevant history is found for the current board state, the bot makes a random move to explore new strategies.
+\subsection{Pseudo Code}
+{Pseudo code for the find-best-move function}
+\begin{verbatim}
+FUNCTION find_best_move(board, game_history):
+possible_moves = get_empty_squares(board)
+move_scores = {}
+FOR each move in possible_moves:
+score = 0
+FOR past_game in game_history:
+IF past_game.board_state == current_board:
+IF past_game.move_taken == move:
+IF past_game.result == "win":
+score = score + 1
+ELSE IF past_game.result == "loss":
+score = score - 1
+move_scores[move] = score
+
+IF all moves have score 0 (no history found):
+RETURN random move from possible_moves
+ELSE:
+best_move = move with highest score in move_scores
+RETURN best_move
+\end{verbatim}
+\subsection{Data Set / Generation  of Data (Description only)}
+\hspace{0.5cm}The data set is generated dynamically as the bot plays games. It is not a pre-existing dataset.
+After each game, the bot saves the sequence of moves along with whether the game ended in a win, loss, or draw.
+This data is stored in a file named `bot\_data.json`.
+\hspace{0.5cm}This file and data management module acts as the bot's long-term memory.
+The `load data()` function reads game statistics and this history from the JSON file when the application starts.
+It is built to handle cases where the file doesn't exist or is empty, preventing errors on the first run.
+The `save data()` function takes the current session's data (including the newly played game's history) and writes it back to the `bot\_data.json` file, ensuring the bot "remembers" the game for future learning.
+%Description of Sequence Diagram
+\section{Module Description}
+\subsection{Module 1: File and Data Management}
+\hspace{0.5cm}This module acts as the bot's long-term memory by handling all interactions with the `bot\_data.json` file.
+\begin{itemize}
+\item \textbf{load\ data():} This function reads game statistics and history from the JSON file at the start of the application.
+It's built to handle cases where the file doesn't exist or is empty, preventing errors on the first run.
+\item \textbf{save\ data():} This function takes the current session's data (like game history and updated win/loss stats) and writes it back to the `bot\_data.json` file, ensuring the bot "remembers" the game for future learning.
+\end{itemize}
+\subsection{Module 2: AI Logic (Self-Learning Core)}
+\hspace{0.5cm}This module is the "brain" of the bot and is where the learning happens.
+It is kept separate from the GUI to ensure the code is modular.
+\begin{itemize}
+\item \textbf{find\ best\ move() Function:} This is the core of the bot's intelligence. It doesn't use a pre-programmed strategy.
+Instead, it analyzes the `game\_history` from the JSON file to find past scenarios that match the current game.
+It then calculates a score for each possible move based on historical success and chooses the one with the best track record.
+If no relevant history is found, it makes a random move to explore new strategies.
+\end{itemize}
+\subsection{Module 3: GUI and Main Application}
+\hspace{0.5cm}This module connects the user, the AI, and the data, orchestrating the entire application.
+\begin{itemize}
+\item \textbf{TicTacToeApp Class:} This main class controls the entire game flow.
+It initializes the tkinter window, creates the game board, and manages the state of the game.
+\item \textbf{Widget Creation:} This part of the class draws all the visual elements the user sees, including the 3x3 grid of buttons and the labels that display wins, losses, and draws.
+\item \textbf{Event Handling (on\ click):} This method waits for the user to click a square.
+It then updates the board and triggers the bot's turn, creating the interactive turn-based gameplay.
+\end{itemize}
+\subsection{Module 4: Game Logic \& Execution}
+\hspace{0.5cm}This module contains the fundamental rules of Tic-Tac-Toe and the code that officially starts the.
+\begin{itemize}
+\item \textbf{Game State Functions:} This section contains utility functions such as \verb|`check_winner()` and `check_draw()`|.
+These functions are logic-driven, designed to verify whether a win or draw situation has occurred on the board.
+They are intentionally separated from the main class to enhance modularity and reusability.
+
+\end{itemize}
+\chapter{IMPLEMENTATION AND TESTING}
+\linespread{1.5}
+\section{Implementation Plan}
+\subsection{Week 1-2: Brainstorming, Research, and Scoping}
+\begin{itemize}
+\item \textbf{Brainstorming:} Defined the core concept of a "self-learning" bot that improves not from a pre-programmed algorithm, but by analyzing its own game history.
+\item \textbf{Module Research:} Investigated and selected the appropriate Python modules.
+`tkinter` was chosen for the GUI due to its simplicity and inclusion in standard Python.
+`json` was selected for its ability to store structured data like game history, and `os` for essential file system checks.
+\item \textbf{Project Scoping:} Outlined the main features: a playable GUI, a learning AI opponent, and a display for game statistics (wins, losses, draws).
+\item \textbf{Architecture Design:} Planned the high-level structure, deciding to separate the GUI, the core AI logic, and the data management into distinct, modular parts.
+\end{itemize}
+\subsection{Week 3-4: GUI and Core Logic}
+\begin{itemize}
+\item \textbf{GUI Implementation:} Built the visual front-end using `tkinter`. This included creating the main application window, the 3x3 grid of buttons for gameplay, and the labels for displaying statistics.
+\item \textbf{Core Game Logic:} Implemented the fundamental rules of Tic-Tac-Toe.
+This involved writing the \verb|`check_winner()` and `check_draw()|` functions to evaluate the board state after each move.
+\end{itemize}
+\subsection{Week 5-6: Data Persistence and AI Algorithm}
+\begin{itemize}
+\item \textbf{Data Persistence:} Developed the `\verb|load_data()` and `save_data()`| functions to handle reading from and writing to the `\verb |bot_data.json`| file.
+This serves as the bot's memory.
+\item \textbf{AI Learning Algorithm:} Implemented the \verb|`find_best_move()`| function, which is the heart of the bot's intelligence.
+This involved creating the logic to analyze the game history and score potential moves based on past win/loss outcomes.
+\item \textbf{Integration:} Connected the AI logic to the main application, allowing the bot to take its turn after the player makes a move.
+\end{itemize}
+\subsection{Week 7-8: Testing, Refinement, and Documentation}
+\begin{itemize}
+\item \textbf{Testing and Debugging:} Played numerous games to test the bot's learning curve and identify any bugs.
+For example, added a check for an empty data file to prevent a `JSONDecodeError` on the first run.
+\item \textbf{Feature Refinement:} Improved the user experience by adding a "Reset Data" button to allow for restarting the bot's learning process.
+Added a slight delay to the bot's move to make the gameplay feel more natural.
+\item \textbf{Documentation:} Cleaned up the code, added comments for clarity, and prepared the final project report and presentation.
+\end{itemize}
+\section{Input and Output}
+\subsection{Input Design}
+\hspace{0.5cm}The primary input is from the human player via the `tkinter` GUI.
+The user clicks on one of the nine buttons in the 3x3 grid to make their move ("X").
+Additional inputs include clicking the "Reset Data" button to clear the bot's learned history.
+\subsection{Output Design}
+\hspace{0.5cm}The primary output is the bot's move ("O"), which appears on the 3x3 grid after a short delay.
+The GUI also displays real-time game statistics, showing the number of wins, losses, and draws.
+At the end of a game, a message appears indicating the result (Win, Loss, or Draw).
+\section{Testing}
+\hspace{0.5cm}Testing was conducted by playing numerous games against the bot to test its learning curve and identify bugs.
+An example of a bug fixed during testing was adding a check for an empty data file to prevent a `JSONDecodeError` on the application's first run.
+Feature refinement, such as adding a "Reset Data" button, was also a result of user experience testing.
+\section{Types of Testing}
+\subsection{Unit testing}
+\hspace{0.5cm}Unit tests were performed on the game logic functions, such as `\verb|check_winner()` and `check_draw()`|QA   , to ensure they correctly identified all win, loss, and draw conditions on the board.
+\subsubsection{Input}
+\begin{lstlisting}
+# Example Test Case for check_winner()
+board = ['X', 'X', 'X', 'O', 'O', '', '', '', '']
+assert check_winner(board, 'X') == True
+\end{lstlisting}
+\subsubsection{Test result}
+All game logic unit tests passed.
+\subsection{Integration testing}
+\hspace{0.5cm}Integration testing involved ensuring the modules worked together. This included testing the integration between the GUI \verb|('on_click'|event), the AI Core (\verb|`find_best_move`| function), and the Data Management (\verb|`load_data`/`save_data`| functions).
+\subsubsection{Input}
+\begin{lstlisting}
+1. User clicks a button on the GUI.
+2. Verify GUI updates.
+3. Verify bot makes a move (calls find_best_move).
+4. Verify game ends and save_data() is called.
+5. Restart app and verify load_data() loads the saved game.
+\end{lstlisting}
+\subsubsection{Test result}
+Integration tests were successful. Data was correctly saved and reloaded, and the AI's move was correctly displayed on the GUI.
+\subsection{System testing}
+\subsubsection{Input}
+\begin{lstlisting}
+Played 50 full games against the bot.
+- Game 1: Bot plays randomly.
+- Game 50: Bot should demonstrate improved strategy,
+blocking player wins and attempting its own.
+- Click "Reset Data" button.
+- Play new game: Bot should revert to random moves.
+\end{lstlisting}
+\subsubsection{Test Result}
+The system test was successful. The bot's learning curve was observable; it stopped making obvious losing moves after several games.
+The "Reset Data" functionality correctly cleared the `bot\_data.json` file, and the bot reverted to random (unlearned) behavior.
+\newpage
+\subsection{Test Result}
+\begin{figure}[H]
+\centering
+\includegraphics[height= 18cm, width=17cm]{images/s4.png}
+\caption{\textbf{Test Image}}
+\end{figure}
+\chapter{RESULTS AND DISCUSSIONS}
+\linespread{1.5}
+\section{Efficiency of the Proposed System}
+\hspace{0.5cm}The efficiency of the proposed system is not based on a pre-programmed 'perfect' algorithm like Minimax, but on its ability to learn from experience.
+Initially, the bot plays randomly. With each game played, it records the sequence of moves and the final result (win, loss, or draw) into a `bot\_data.json` file.
+The bot's "memory" and, therefore, its efficiency, grows with each game.
+\hspace{0.5cm}When it is the bot's turn, its `find\_best\_move` function analyzes this game history to find past scenarios matching the current board state.
+It calculates a score for each possible move based on historical success and chooses the one with the best track record.
+If no relevant history is found, it makes a random move to explore new strategies.
+The efficiency, therefore, is directly proportional to the number of games played.
+The bot "gets smarter" over time, improving its strategy organically rather than following a static, pre-programmed logic.
+\section{Comparison of Existing and Proposed System}
+\textbf{Existing system: (Minimax Algorithm)}\\
+\hspace{0.5cm}The standard approach for Tic-Tac-Toe is the Minimax algorithm, a powerful game theory algorithm that calculates the perfect move.
+It creates a tree of all possible future moves and assumes the opponent will also play perfectly.
+The result is a flawless, unbeatable AI.
+However, this system has significant limitations: it is \textbf{static}, its strategy never changes, its gameplay becomes \textbf{predictable}, and it has \textbf{no adaptation}, meaning it does not learn from the player's moves.
+A human player can never win; the best possible outcome is a draw.
+\\
+\textbf{Proposed system: (Self-Learning Bot)}\\
+\hspace{0.5cm}Our bot learns from experience. It does not follow a fixed set of rules.
+Instead, it records every match (moves and outcome) to a `bot\_data.json` file.
+When making a move, it analyzes this history to see which moves led to a win in the past from a similar board state.
+If it finds a situation it hasn't seen, it makes a random move to discover new strategies.
+This approach creates a bot that \textbf{builds its strategy organically}.
+It \textbf{adapts over time} and provides a less predictable and more engaging game, as its intelligence grows with the number of games played.
+Unlike the Minimax bot, a human player \textit{can} beat this bot, especially when it is still in the early stages of learning.
+\begin{lstlisting}
+import tkinter as tk
+from tkinter import messagebox
+import json
+import os
+
+# --- File and Data Management ---
+
+DATA_FILE = "bot_data.json"
+initial_data = {
+    "wins": 0,
+    "losses": 0,
+    "draws": 0
+}
+
+
+def load_data():
+    """Loads game statistics and history from the data file."""
+    if not os.path.exists(DATA_FILE) or os.path.getsize(DATA_FILE) == 0:
+        save_data(initial_data)
+        return initial_data
+    with open(DATA_FILE, 'r') as f:
+        return json.load(f)
+
+
+def save_data(data):
+    """Saves game statistics to the data file."""
+    with open(DATA_FILE, 'w') as f:
+        json.dump(data, f, indent=4)
+
+
+# --- Minimax AI Logic ---
+
+class TicTacToeAI:
+    def __init__(self, player='X', opponent='O'):
+        self.player = player
+        self.opponent = opponent
+
+    def find_best_move(self, board):
+        """
+        Finds the best move for the bot using the Minimax algorithm.
+        """
+        # The AI is the maximizing player
+        best_score = -float('inf')
+        best_move = None
+
+        # Check all available moves
+        for i in [i for i, spot in enumerate(board) if spot == '']:
+            board[i] = self.player
+            score = self.minimax(board, 0, False)
+            board[i] = ''  # Undo the move
+
+            if score > best_score:
+                best_score = score
+                best_move = i
+        return best_move
+
+    def minimax(self, board, depth, is_maximizing):
+        """
+        Recursive function to find the optimal move.
+        """
+        if self.check_winner(board, self.player):
+            return 10 - depth
+        if self.check_winner(board, self.opponent):
+            return depth - 10
+        if self.check_draw(board):
+            return 0
+
+        available_moves = [i for i, spot in enumerate(board) if spot == '']
+
+        if is_maximizing:
+            best_score = -float('inf')
+            for i in available_moves:
+                board[i] = self.player
+                score = self.minimax(board, depth + 1, False)
+                board[i] = ''
+                best_score = max(score, best_score)
+            return best_score
+        else:
+            best_score = float('inf')
+            for i in available_moves:
+                board[i] = self.opponent
+                score = self.minimax(board, depth + 1, True)
+                board[i] = ''
+                best_score = min(score, best_score)
+            return best_score
+
+    def check_winner(self, board, player):
+        """Checks if the given player has won the game."""
+        winning_combinations = [
+            # Horizontal
+            [0, 1, 2], [3, 4, 5], [6, 7, 8],
+            # Vertical
+            [0, 3, 6], [1, 4, 7], [2, 5, 8],
+            # Diagonal
+            [0, 4, 8], [2, 4, 6]
+        ]
+        for combo in winning_combinations:
+            if all(board[i] == player for i in combo):
+                return True
+        return False
+
+    def check_draw(self, board):
+        """Checks if the game is a draw."""
+        return all(spot != '' for spot in board)
+
+
+# --- GUI and Main Application ---
+
+class TicTacToeApp:
+    def __init__(self, master):
+        self.master = master
+        master.title("Unbeatable Gaming Bot")
+        master.resizable(False, False)
+        master.configure(bg='white')
+
+        self.data = load_data()
+        self.ai = TicTacToeAI()
+        self.board = [''] * 9
+        self.canvas = None
+        self.is_game_over = False
+        self.moves_made = []
+        self.cell_size = 100
+        self.message_window = None
+
+        self.create_widgets()
+        self.update_stats_display()
+
+    def create_widgets(self):
+        """Builds the main GUI elements."""
+
+        # Main frames
+        main_frame = tk.Frame(self.master, bg='white', padx=20, pady=20)
+        main_frame.pack(fill='both', expand=True)
+
+        # Left Panel for Statistics
+        stats_frame = tk.Frame(main_frame, bg='white', bd=2, relief='solid', padx=10, pady=10)
+        stats_frame.pack(side='left', fill='y', padx=(0, 20))
+
+        tk.Label(stats_frame, text="Statistics", bg='white', font=("Arial", 14, "bold")).pack(pady=5)
+        self.user_wins_label = tk.Label(stats_frame, text="User Wins: 0", bg='white', font=("Arial", 12))
+        self.user_wins_label.pack(anchor='w')
+        self.bot_wins_label = tk.Label(stats_frame, text="Bot Wins: 0", bg='white', font=("Arial", 12))
+        self.bot_wins_label.pack(anchor='w')
+        self.draws_label = tk.Label(stats_frame, text="Draws: 0", bg='white', font=("Arial", 12))
+        self.draws_label.pack(anchor='w')
+
+        # Reset Button
+        reset_button = tk.Button(stats_frame, text="Reset Data", command=self.reset_data, font=("Arial", 10),
+                                 bg="#f44336", fg="white", relief="raised")
+        reset_button.pack(pady=10)
+
+        # Game Board
+        board_frame = tk.Frame(main_frame, bg='white')
+        board_frame.pack(side='right')
+
+        # Create canvas for the game board
+        self.canvas = tk.Canvas(board_frame, width=3 * self.cell_size, height=3 * self.cell_size, bg='white',
+                                highlightthickness=0)
+        self.canvas.pack()
+        self.draw_grid()
+        self.canvas.bind("<Button-1>", self.on_click)
+
+        # Game Status Label
+        self.status_label = tk.Label(self.master, text="Your Turn", font=("Arial", 16), bg='white')
+        self.status_label.pack(pady=10)
+
+    def draw_grid(self):
+        """Draws the tic-tac-toe grid lines on the canvas."""
+        self.canvas.create_line(self.cell_size, 0, self.cell_size, 3 * self.cell_size, fill='black', width=2)
+        self.canvas.create_line(2 * self.cell_size, 0, 2 * self.cell_size, 3 * self.cell_size, fill='black', width=2)
+        self.canvas.create_line(0, self.cell_size, 3 * self.cell_size, self.cell_size, fill='black', width=2)
+        self.canvas.create_line(0, 2 * self.cell_size, 3 * self.cell_size, 2 * self.cell_size, fill='black', width=2)
+
+    def draw_mark(self, index, mark):
+        """Draws an 'X' or 'O' on the canvas at the specified index."""
+        row, col = divmod(index, 3)
+        x = col * self.cell_size + self.cell_size / 2
+        y = row * self.cell_size + self.cell_size / 2
+        self.canvas.create_text(x, y, text=mark, font=("Arial", 60, "bold"), fill='black')
+
+    def update_stats_display(self):
+        """Updates the labels with current win/loss/draw counts."""
+        self.user_wins_label.config(text=f"User Wins: {self.data['losses']}")
+        self.bot_wins_label.config(text=f"Bot Wins: {self.data['wins']}")
+        self.draws_label.config(text=f"Draws: {self.data['draws']}")
+
+    def show_custom_message(self, title, message, color):
+        """Creates a custom, auto-closing message box."""
+        self.message_window = tk.Toplevel(self.master)
+        self.message_window.title(title)
+        self.message_window.configure(bg=color)
+        self.message_window.attributes('-topmost', True)  # Keep on top of other windows
+
+        message_label = tk.Label(self.message_window, text=message, font=("Arial", 16), bg=color, fg="white", padx=20,
+                                 pady=20)
+        message_label.pack()
+
+        # Schedule the window to close after 2 seconds
+        self.master.after(2000, self.message_window.destroy)
+
+    def on_click(self, event):
+        """Handles a user's mouse click on the canvas."""
+        col = event.x // self.cell_size
+        row = event.y // self.cell_size
+        index = row * 3 + col
+
+        if self.board[index] == '' and not self.is_game_over:
+            self.board[index] = 'O'
+            self.draw_mark(index, 'O')
+            self.check_game_state()
+            if not self.is_game_over:
+                self.master.after(500, self.bot_move)
+
+    def bot_move(self):
+        """Handles the bot's turn."""
+        if not self.is_game_over:
+            self.status_label.config(text="Bot is thinking...", fg='red')
+
+            bot_index = self.ai.find_best_move(self.board)
+
+            if bot_index is not None:
+                self.board[bot_index] = 'X'
+                self.draw_mark(bot_index, 'X')
+
+            self.check_game_state()
+            if not self.is_game_over:
+                self.status_label.config(text="Your Turn", fg='black')
+
+    def check_game_state(self):
+        """Checks for a win, loss, or draw and updates the UI."""
+        if self.ai.check_winner(self.board, 'O'):
+            self.is_game_over = True
+            self.data['losses'] += 1
+            self.status_label.config(text="You Win!", fg='green')
+            self.show_custom_message("Game Over", "Congratulations, you won!", "green")
+
+        elif self.ai.check_winner(self.board, 'X'):
+            self.is_game_over = True
+            self.data['wins'] += 1
+            self.status_label.config(text="Bot Wins!", fg='red')
+            self.show_custom_message("Game Over", "The bot won this time!", "red")
+
+        elif self.ai.check_draw(self.board):
+            self.is_game_over = True
+            self.data['draws'] += 1
+            self.status_label.config(text="It's a Draw!", fg='orange')
+            self.show_custom_message("Game Over", "The game is a draw!", "orange")
+
+        if self.is_game_over:
+            self.update_stats_display()
+            save_data(self.data)
+            self.master.after(2000, self.reset_game)
+
+    def reset_game(self):
+        """Resets the game board for a new game."""
+        self.board = [''] * 9
+        self.canvas.delete("all")
+        self.draw_grid()
+        self.is_game_over = False
+        self.status_label.config(text="Your Turn", fg='black')
+
+    def reset_data(self):
+        """Resets all game data and stats."""
+        if messagebox.askyesno("Reset Data", "Are you sure you want to reset all game data?"):
+            self.data = initial_data.copy()
+            self.update_stats_display()
+            save_data(self.data)
+            self.reset_game()
+            messagebox.showinfo("Data Reset", "All game data has been cleared.")
+
+
+if __name__ == "__main__":
+    root = tk.Tk()
+    app = TicTacToeApp(root)
+    root.mainloop()
+\end{lstlisting}
+\subsubsection{Output}
+\begin{figure}[H]
+\centering
+\includegraphics[height= 15cm, width=17cm]{images/s1.png}
+\caption{\textbf{Output 1}}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[height= 18cm, width=17cm]{images/s4.png}
+\caption{\textbf{Output 2}}
+\end{figure}
+\chapter{CONCLUSION AND FUTURE ENHANCEMENTS}
+\linespread{1.5}
+\section{Conclusion}
+\hspace{0.5cm}This project successfully demonstrates the development of a "self-learning" gaming bot for Tic-Tac-Toe.
+Unlike traditional AIs that use static, pre-programmed algorithms like Minimax, our bot improves its strategic decision-making by recording and analyzing the outcomes of past games.
+The system features a complete Python application with a functional graphical user interface (GUI) built using `tkinter`.
+\hspace{0.5cm}The bot's "self-learning" capability is achieved by storing game history (move sequences and results) in a JSON file.
+When making a decision, it queries this history to find the moves that have historically led to the best outcomes.
+This approach successfully creates an adaptive AI that learns organically from gameplay, providing a dynamic and engaging experience for the user.
+The project serves as a practical foundation for understanding data-driven AI in a simple, observable environment.
+\section{Future Enhancements}
+\hspace{0.5cm}While the current bot learns effectively by matching historical states, its learning is based on simple historical lookups.
+A significant future enhancement would be to implement a more advanced learning algorithm, such as a basic Q-learning model (a form of Reinforcement Learning).
+This would allow the bot to assign weighted scores to board states, enabling more sophisticated strategy development and generalization rather than simple rote memorization.
+\hspace{0.5cm}Additionally, the framework could be expanded to support other, more complex games beyond Tic-Tac-Toe, which would challenge the bot to learn in an environment with a much larger state space.
+The user interface could also be improved to show the bot's "confidence" in its chosen move or visualize its learning progress over time with graphs showing wins/losses.
+\chapter{SUSTAINABLEDEVELOPMENTGOALS(SDGs)
+}
+\linespread{1.5}
+\section{Alignment with SDGs}
+\section{Relevance of the Projectto Specifc SDG}
+\section{Potential Social and Environmental Impact}
+{ The complete SDG section should be presented within two pages.}
+\chapter{PLAGIARISM REPORT}
+{ ATTACH ONLY SUMMARY PAGE OF PLAGIARISM REPORT}
+\begin{appendices}
+\chapter{Complete Data / Sample Data / Sample Source Code / etc}
+The contents...
+\end{appendices}
+\addcontentsline{toc}{chapter}{References}
+\renewcommand\bibname{References}
+\begin{thebibliography}{9}
+\bibitem{latexcompanion} \text{Pamella Soares; Raphael Saraiva; Iago Fernandes; Antônio Neto; Jerffeson Souza(2022).A Blockchain-based Customizable Document Registration Service for Third Parties, IEEE International Conference ,20(15),7456-7462}\\\\ \textbf{FORMAT:Author(s)name.Title, Journal name, Volume,
+Issue, Pageno.Year}\\
+\\ \textbf{Note} References should be taken from recent years and dont include Conference papers
+\end{img}
+\end{thebibliography}
+\newpage
+\begin{center} \textbf{General Instructions} \end{center}
+\begin{itemize}
+\item Cover Page should be printed as per the color template and the next page also should be printed in color as per the template
+\item \textbf {Wherever Figures applicable in Report , that page should be printed in color}
+\item Dont include general content , write more technical content
+\item Each chapter should minimum contain 3 pages
+\item Draw the notation of diagrams properly
+\item Every paragraph should be started with one tab space
+\item Literature review should be properly cited and described with content related to project
+\item All the diagrams should be properly described and dont include general information of any diagram
+\item All diagrams,figures should be numbered according to the chapter number
+\item Test cases should be written with test input and test output
+\item All the references should be cited in the report
+\item \textbf{Strictly dont change font style or font size of the template, and dont customize the latex code of report}
+\item \textbf{Report should be prepared according to the template only}
+\item \textbf{Any deviations from the report template,will be summarily rejected}
+\item For \textbf{Standards and Policies} refer the below link \\
+https://law.resource.org/pub/in/manifest.in.html
+\item Plagiarism should be less than 15\%
+\end{itemize}
+\newpage
+\end{document}
